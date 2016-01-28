@@ -6,14 +6,14 @@
 <img width="732" alt="2016-01-29 12 16 27" src="https://cloud.githubusercontent.com/assets/7741632/12648496/9e964cb8-c61d-11e5-8bdf-8282db3ff791.png">
 
 ## __3. 적극적인 개발가이드 반영__
-	- 그루비 적용 [CODE](https://oss.navercorp.com/2016-bootcamp-projects/01-NIT/blob/master/src/main/java/com/navercorp/nit/repository/Issue/issueRepositorySql.groovy) 
-	<img width="767" alt="2016-01-29 12 19 12" src="https://cloud.githubusercontent.com/assets/7741632/12648598/08b433f8-c61e-11e5-9932-dd21771edaa7.png">
+- 그루비 적용 [CODE](https://oss.navercorp.com/2016-bootcamp-projects/01-NIT/blob/master/src/main/java/com/navercorp/nit/repository/Issue/issueRepositorySql.groovy) 
+<img width="767" alt="2016-01-29 12 19 12" src="https://cloud.githubusercontent.com/assets/7741632/12648598/08b433f8-c61e-11e5-9932-dd21771edaa7.png">
 
 # __Something Great!__
 ## __1.  Pair programming__
 ![4](https://cloud.githubusercontent.com/assets/7741632/12648365/026762d2-c61d-11e5-9b94-56cf936d6b2a.jpg)
-## __2. only GIT CLI 사용 __
-## __3. Reference 공유 및 공식 Reference 보는 습관 __[LINK](https://oss.navercorp.com/2016-bootcamp-projects/01-NIT/issues?q=is%3Aopen+is%3Aissue+label%3AReference)
+## __2. only GIT CLI 사용__
+## __3. Reference 공유 및 공식 Reference 보는 습관__[LINK](https://oss.navercorp.com/2016-bootcamp-projects/01-NIT/issues?q=is%3Aopen+is%3Aissue+label%3AReference)
 <img width="923" alt="2016-01-29 12 25 06" src="https://cloud.githubusercontent.com/assets/7741632/12648762/d1d7819a-c61e-11e5-900f-463b7834fb0e.png">
 
 # __부트캠프를 진행하기 전과 비교하여 달라진 점__
