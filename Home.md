@@ -1,3 +1,4 @@
+![22933](https://cloud.githubusercontent.com/assets/7741632/12652078/9eb24558-c62c-11e5-9e65-cfa1d67ae6c3.jpg)
 # __Something Different!__
 ## __1. 많은 토론! 탄탄한 구조화!__
 ![22840](https://cloud.githubusercontent.com/assets/7741632/12648368/02833674-c61d-11e5-9ede-1122fef2c2d4.jpg) 
