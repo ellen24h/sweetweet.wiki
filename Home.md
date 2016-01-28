@@ -1,3 +1,6 @@
+# 미구현 내용
+### Flicker, 무한스크롤, File 미리보기(Upload는 가능)
+
 ![22933](https://cloud.githubusercontent.com/assets/7741632/12652078/9eb24558-c62c-11e5-9e65-cfa1d67ae6c3.jpg)
 # __Something Different!__
 ## __1. 많은 토론! 탄탄한 구조화!__
@@ -23,5 +26,3 @@
 (수염이 길었다. 두명이 코피를 흘렸다.)
 ![s__778608](https://cloud.githubusercontent.com/assets/7741632/12649852/aadbf95e-c623-11e5-9b2e-519979e6bbd0.jpg)
 
-# 미구현 내용
-### Flicker, 무한스크롤, File 미리보기(Upload는 가능)
