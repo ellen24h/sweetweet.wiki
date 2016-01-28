@@ -23,3 +23,5 @@
 (수염이 길었다. 두명이 코피를 흘렸다.)
 ![s__778608](https://cloud.githubusercontent.com/assets/7741632/12649852/aadbf95e-c623-11e5-9b2e-519979e6bbd0.jpg)
 
+# 미구현 내용
+## Flicker, 무한스크롤, File 미리보기(Upload는 가능)
