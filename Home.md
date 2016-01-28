@@ -1,4 +1,4 @@
-### 미구현 내용 : Flicker, 무한스크롤, File 미리보기(Upload는 가능)
+### 더 구현 할 내용 : Flicker, 무한스크롤, File 미리보기(Upload는 가능)
 
 ![22933](https://cloud.githubusercontent.com/assets/7741632/12652078/9eb24558-c62c-11e5-9e65-cfa1d67ae6c3.jpg)
 # __Something Different!__
