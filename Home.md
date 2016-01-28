@@ -20,4 +20,5 @@
 ## 1. 팀원간에 서로 지식을 공유하는 것이 익숙해졌다. (페어프로그래밍, 레퍼런스 공유 등)
 ## 2. 깔끔한 코드 작성에 대한 욕심이 생겼다.
 (수염이 길었다. 두명이 코피를 흘렸다.)
+![s__778608](https://cloud.githubusercontent.com/assets/7741632/12649852/aadbf95e-c623-11e5-9b2e-519979e6bbd0.jpg)
 ![2](https://cloud.githubusercontent.com/assets/7741632/12648364/0241e232-c61d-11e5-80e1-409a831c5a1d.jpg)
